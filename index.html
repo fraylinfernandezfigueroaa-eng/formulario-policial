@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Policial Nacional</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #000000, #0a1a2f);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #0e0e0e;
+            border: 2px solid #1e90ff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 0 25px rgba(30, 144, 255, 0.4);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            max-width: 300px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e90ff;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #1e90ff;
+            border-radius: 8px;
+            background: #121212;
+        }
+
+        .question label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        select, input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            background: #000;
+            color: #fff;
+            border: 1px solid #1e90ff;
+            border-radius: 6px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 20px;
+        }
+
+        .radio-group label {
+            font-weight: normal;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: #1e90ff;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #0b5ed7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="logo">
+            <img src="logo.png" alt="Palanqueo RP">
+        </div>
+
+        <h1>Formulario Policial Nacional</h1>
+
+        <form>
+
+            <div class="question">
+                <label>1. Nombre completo del aspirante</label>
+                <input type="text" required>
+            </div>
+
+            <div class="question">
+                <label>2. Edad</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>18 - 25</option>
+                    <option>26 - 35</option>
+                    <option>36 - 45</option>
+                    <option>46+</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>3. ¿Conoce las normas del rol policial?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q3" required> Sí</label>
+                    <label><input type="radio" name="q3"> No</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>4. ¿Qué haría ante una persecución?</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>Solicitar refuerzos</option>
+                    <option>Disparar sin aviso</option>
+                    <option>Perder al sospechoso</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>5. ¿Está permitido el abuso de poder?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q5" required> Sí</label>
+                    <label><input type="radio" name="q5"> No</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>6. ¿Respeta la cadena de mando?</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>Siempre</option>
+                    <option>A veces</option>
+                    <option>Nunca</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>7. ¿Uso correcto del armamento?</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>Solo en situaciones necesarias</option>
+                    <option>En cualquier momento</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>8. ¿Acepta sanciones si incumple normas?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="q8" required> Sí</label>
+                    <label><input type="radio" name="q8"> No</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>9. Experiencia previa en roles policiales</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>Ninguna</option>
+                    <option>Básica</option>
+                    <option>Avanzada</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>10. ¿Por qué quiere ingresar a la Policía Nacional?</label>
+                <input type="text" required>
+            </div>
+
+            <button class="submit-btn" type="submit">ENVIAR FORMULARIO</button>
+
+        </form>
+
+        <footer>
+            © Policía Nacional - Palanqueo RP | Formulario Oficial
+        </footer>
+
+    </div>
+
+</body>
+</html>
